@@ -17,18 +17,6 @@ npm run dev
 npm run build
 npm run preview
 ```
-
-## النشر على Vercel
-1. ارفع مجلد المشروع إلى مستودع GitHub.
-2. افتح https://vercel.com/new وسجّل الدخول.
-3. اختر مستودع GitHub.
-4. Framework Preset: Vite.
-5. Build Command: `npm run build`
-6. Output Directory: `dist`
-7. اضغط Deploy.
-
-ملف `vercel.json` يهيئ إعادة توجيه المسارات إلى تطبيق SPA.
-
 ## ما يعمل في هذه النسخة
 - لوحة تعلم عربية RTL ومتجاوبة.
 - خريطة منهج من عشرة مستويات (المحتوى التفصيلي متوفر حالياً للمستويين الأول والثاني كنواة أولية).
